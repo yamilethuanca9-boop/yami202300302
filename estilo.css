@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f7e2c9;
+}
+
+header {
+    background-color: #cf94a9;
+    color: rgb(22, 21, 21);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+nav ul li a {
+    color: rgb(242, 143, 214);
+    text-decoration: none;
+    background-color: #090909;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+section {
+    background-color: rgb(217, 205, 220);
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
